@@ -1,0 +1,30 @@
+{
+  "name": "aws",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon --exec ts-node src/index.ts"
+  },
+  "keywords": [],
+  "author": "Anup",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/multer": "^2.0.0",
+    "@types/node": "^24.2.0",
+    "dotenv": "^17.1.0",
+    "nodemon": "^3.1.10",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "@aws-sdk/client-ec2": "^3.843.0",
+    "@aws-sdk/client-s3": "^3.858.0",
+    "@aws-sdk/client-ssm": "^3.864.0",
+    "axios": "^1.10.0",
+    "express": "^5.1.0",
+    "multer": "^2.0.2",
+    "ts-node": "^10.9.2"
+  }
+}
